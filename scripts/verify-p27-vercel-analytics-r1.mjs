@@ -29,6 +29,18 @@ function routeFile(route) {
   return join(root, 'dist', route.replace(/^\//, ''), 'index.html');
 }
 
+// A provider-generated policy names allowed endpoints without loading them.
+// The separate Cloudflare gate still checks its exact content and placement.
+const provider = JSON.parse(await readFile(join(root, 'src/generated/build-meta.json'), 'utf8')).provider;
+const cloudflarePolicyMeta = /^<meta http-equiv="Content-Security-Policy" content="[^"<>]*" data-cloudflare-csp="hash-bound">/;
+const withoutCloudflarePolicy = (html) => {
+  if (provider !== 'cloudflare') return html;
+  const head = /<head(?:\s[^>]*)?>/i.exec(html);
+  if (!head) return html;
+  const offset = head.index + head[0].length;
+  return html.slice(0, offset) + html.slice(offset).replace(cloudflarePolicyMeta, '');
+};
+
 const routes = registry.routes.filter(route => route.indexable).map(route => route.path);
 let instrumented = 0;
 for (const route of routes) {
@@ -36,7 +48,7 @@ for (const route of routes) {
   equal(html.split(tag).length - 1, 1, 'analytics script exact once on ' + route);
   check(!html.includes('cdn.vercel-insights.com') && !html.includes('va.vercel-scripts.com'), 'no external analytics host on ' + route);
   equal(html.split('<script defer src="/ga4-consent.js"></script>').length - 1, 1, 'GA4 consent control occurs once on ' + route);
-  check(!/googletagmanager\.com|google-analytics\.com|analytics\.google\.com/i.test(html), 'no Google Analytics endpoint preloaded on ' + route);
+  check(!/googletagmanager\.com|google-analytics\.com|analytics\.google\.com/i.test(withoutCloudflarePolicy(html)), 'no Google Analytics endpoint preloaded on ' + route);
   instrumented += 1;
 }
 
