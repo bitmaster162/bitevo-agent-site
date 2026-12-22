@@ -39,6 +39,6 @@ const wrongOverlay=overlay.replace(selected.get('/'),selected.get('/').replace(/
 assert.notEqual(wrongOverlay,overlay);
 assert.throws(()=>verifyExactProductionOverlay(source,wrongOverlay),/OVERLAY_SHA/);
 assert.throws(()=>verifyExactProductionOverlay(source,overlay.slice(0,-1)),/OVERLAY_SHA/);
-assert.equal(BASE_SHA,'876b36853e7da32562f1e3401013932f6f5b6656469cb4385f64128005df77f5');
-assert.equal(OVERLAY_SHA,'a2fcc1115cf0a42677cb9b621b48d082d06b9717da018600a4434a253a40d249');
+assert.equal(BASE_SHA,'4c15fcd7acd4fe2ff45c890cba7d277307b5565e931d0e4e1d33de7b86d80941');
+assert.equal(OVERLAY_SHA,'25e4ec26cd6bb124049c8ee8c62e58f5927ec7c840b4bc082b31a9757784f928');
 console.log('PRODUCTION_CURRENTNESS_OVERLAY=PASS routes=14 exact_sha=2 source_variants=2 mode_negatives=7 tamper_denied=3 no_provider_io=1');
