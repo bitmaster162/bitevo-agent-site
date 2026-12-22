@@ -3,7 +3,7 @@
   "kind": "bitevo-site-mutation-lease",
   "leaseId": "71580d48-f733-4be7-9f7c-510d191f0f45",
   "nonce": "1422f557-948e-4b3f-9ede-5bc4f176ad6d",
-  "state": "ACTIVE",
+  "state": "SEALED",
   "repositoryRemote": "https://github.com/bitmaster162/bitevo-agent-site.git",
   "targetRef": "refs/heads/main",
   "baseSha": "d4f5b8f118be801ce228263d45394dd1102464de",
@@ -11,10 +11,10 @@
   "session": "agy-d8-6-pr277-20261223",
   "worktree": "d:/_build_tmp/agy_l01_bitevo_s2_06_20261222",
   "acquiredAt": "2026-12-22T20:01:54.732Z",
-  "updatedAt": "2026-12-22T20:01:54.732Z",
+  "updatedAt": "2026-12-22T20:02:03.471Z",
   "expiresAt": "2026-12-22T20:46:51.000Z",
-  "sealedHead": null,
-  "sealedTree": null,
-  "featureRef": null,
-  "predecessor": "e800e9f50ae0837177ff59d13190a757ed821b9b"
+  "sealedHead": "975ca1d705db7f17c5367f38332e9c91039bc92e",
+  "sealedTree": "c888ab84293c3eca14802bd25477e7f4586b5ed5",
+  "featureRef": "refs/heads/feat/l01-en-entry-audit-breadcrumb-s2-06-20261222",
+  "predecessor": "099e88de2b1b5049815933c52943d41821b3c3a9"
 }
