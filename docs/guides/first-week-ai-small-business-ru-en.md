@@ -77,7 +77,7 @@
 - пришлось ли переделывать результат;
 - принял ли сотрудник итог после проверки.
 
-Не считайте быстрый черновик экономией, если на исправления ушло столько же времени. Если выборка мала, так и запишите: результаты позволяют выбрать следующую проверку, но не обещать будущую выгоду.
+Не считайте быстрый черновик экономией, если на исправления ушло столько же времени. Задайте общий момент окончания наблюдения: отдельно запишите завершённые и проверенные, неудачные и ожидающие задачи, а также суммарное время к этому моменту. Если в вымышленном сравнении А закрыл 12 задач, а Б — 9 и ещё 3 ждут проверки, меньшее затраченное время Б не доказывает экономию: оставшееся время неизвестно, не равно нулю. Если выборка мала, так и запишите: результаты позволяют выбрать следующую проверку, но не обещать будущую выгоду.
 
 Если за использование ИИ платите, заранее установите предел расходов и не повышайте его автоматически. Запишите расходы на все попытки, включая неудачные и повторные, и отдельно число принятых человеком результатов. Расход на один принятый результат = общие расходы / число принятых. Если принятых нет, показатель не определён. Учебный пример на одном наборе из 12 вымышленных задач: вариант А потратил 12 условных единиц на 10 принятых результатов (1,2 на результат), Б — 9 единиц на 6 результатов (1,5). Меньший общий расход не доказывает выгоду; сравните также качество и время проверки. Достигли предела — остановитесь. Не выдумывайте неизвестные расходы.
 
@@ -191,7 +191,7 @@ Record for each attempt:
 - Whether rework was needed.
 - Whether the employee accepted the result after checking.
 
-A fast draft is not a saving if corrections take as long. A small sample can guide the next check but does not prove future value.
+A fast draft is not a saving if corrections take as long. Set the same cutoff for both approaches: record checked completions, failures, pending cases and total time accrued by then. If fictional A completes all 12 tasks but B completes 9 with 3 pending, B's lower accrued time does not prove savings. Remaining time is unknown, not zero. A small sample can guide the next check but does not prove future value.
 
 If using paid AI, set a spending cap beforehand and do not raise it automatically. Record spending on every attempt, including failures and retries, and the number of outputs accepted by a person. Spending per accepted output = total spending / accepted outputs. With zero accepted outputs, the ratio is undefined. Fictional example with the same 12 practice tasks: option A uses 12 imaginary units for 10 accepted outputs (1.2 each); B uses 9 units for 6 outputs (1.5 each). Lower total spending does not prove better value; compare quality and review time too. Stop at the cap, and do not invent unknown spending.
 
