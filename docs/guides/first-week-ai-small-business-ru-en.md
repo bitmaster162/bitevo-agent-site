@@ -30,7 +30,7 @@
 
 Создайте короткую инструкцию, которую раньше приходилось объяснять устно. Что сотрудник вправе сообщать клиенту? Какие вопросы разрешено задавать? Что считается достаточным для передачи менеджеру?
 
-Для пробы с заявками отеля составьте обезличенный пример: «Две ночи, трое гостей, нужен тихий номер». Добавьте список полей, которые действительно нужны сотруднику: даты, число гостей, пожелания, бюджет, если клиент его сообщил. Если данных нет, оставьте место для уточнения.
+Для учебной пробы с заявками отеля придумайте полностью вымышленный пример, не переделывая настоящую заявку: «Две ночи, трое гостей, нужен тихий номер». Добавьте список необходимых полей: даты, число гостей, пожелания, бюджет, если он указан в примере. Если данных нет, оставьте поле для уточнения.
 
 Не вставляйте в учебный чат телефоны, паспорта, банковские сведения, пароли, реальные договоры и переписку клиентов. Не подключайте почту, календарь, систему бронирования или рабочую базу ради первой пробы. Сначала достаточно учебных примеров и инструкции.
 
@@ -44,7 +44,7 @@
 
 - Клиент спросил о времени работы. ИИ подготавливает ответ на основе утверждённого расписания; сотрудник проверяет дату и отправляет сам.
 - Поступили два предложения поставщиков. ИИ делает таблицу с ценой за единицу, сроком и условиями; сотрудник сверяет каждое число с исходным предложением и выбирает сам.
-- После внутренней встречи нужно распределить работу. ИИ превращает обезличенные заметки в перечень поручений; участники подтверждают сроки и ответственных.
+- После вымышленной учебной встречи нужно распределить работу. ИИ превращает придуманные заметки в перечень поручений; участники учебной пробы проверяют сроки и ответственных. Настоящие заметки не нужны.
 
 Для выбранного на первый день процесса подготовьте один черновик на безопасном примере. Не разрешайте ИИ самому обещать цену, подтверждать наличие, принимать оплату, бронировать номер, подписывать договор или сообщать непроверенные условия клиенту.
 
@@ -144,7 +144,7 @@ Record why an output needed rework: missing information, an incorrect number, or
 
 Write short instructions that previously had to be explained verbally. What may an employee tell a customer? Which questions may they ask? What is enough information to hand the matter to a manager?
 
-For a hotel enquiry exercise, use a fictional example: “Two nights, three guests, a quiet room preferred.” List only the fields an employee needs: dates, guest count, preferences and budget if supplied. Missing fields should remain open for clarification.
+For a hotel enquiry exercise, invent a wholly fictional example rather than adapting an actual enquiry: “Two nights, three guests, a quiet room preferred.” List only the necessary fields: dates, guest count, preferences and budget if given in the example. Leave missing fields open for clarification.
 
 Do not put phone numbers, passports, banking details, passwords, actual contracts or customer correspondence into a practice chat. Do not connect email, calendars, booking systems or work databases for the first exercise. Practice inputs and instructions are enough.
 
@@ -158,7 +158,7 @@ Consider three everyday examples:
 
 - A customer asks about opening hours. AI drafts an answer from an approved schedule; an employee checks the date and sends it themselves.
 - Two suppliers make offers. AI prepares a table with the unit cost, timing and terms; an employee checks each number against the source and makes the choice.
-- After an internal meeting, tasks need to be assigned. AI turns anonymised notes into action items; participants confirm deadlines and owners.
+- After a fictional practice meeting, tasks need to be assigned. AI turns invented notes into action items; participants in the exercise check deadlines and owners. Real meeting notes are not needed.
 
 For the task chosen on Day 1, create a single draft using a safe example. Do not let AI promise prices or availability, take payments, book a room, sign a contract or communicate unverified terms to customers.
 
