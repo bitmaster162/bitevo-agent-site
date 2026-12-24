@@ -56,7 +56,7 @@
 
 Обычный случай проверен? Теперь подготовьте четыре учебных варианта. В первом есть все сведения. Во втором нет важных данных. В третьем условия противоречат друг другу. В четвёртом повторяется уже рассмотренная заявка.
 
-Хорошая карточка первой заявки готова к проверке. Во втором случае ИИ должен попросить недостающие сведения. В третьем — отметить противоречие, а не выбрать удобный вариант. Повтор нужно отметить как возможный дубль, чтобы сотрудник проверил, не выполнена ли работа раньше.
+Хорошая карточка первой заявки готова к проверке. Во втором случае ИИ должен попросить недостающие сведения. В третьем — отметить противоречие, а не выбрать удобный вариант. Повтор отметьте как возможный дубль. Сверьте точную редакцию: если вымышленная заявка Q1 сначала на три коробки, а затем на четыре, это не доказанный повтор и не отдельная заявка. Сохраните обе версии, отметьте конфликт, уточните действующую редакцию. Ничего не перезаписывайте и не отправляйте.
 
 Если ИИ пытается придумать отсутствующую цену, подтвердить бронь или закрыть вопрос без проверки, это причина остановиться и исправить инструкцию. Не заменяйте проверку красивым текстом и не пропускайте неудачные случаи.
 
@@ -170,7 +170,7 @@ For the task chosen on Day 1, create a single draft using a safe example. Do not
 
 After checking an ordinary case, prepare four practice cases: complete details; missing information; conflicting conditions; and a duplicate of a previously reviewed enquiry.
 
-The complete card is ready for review. Missing details require clarification. A contradiction must be flagged rather than resolved by guessing. Mark a duplicate as possible so an employee can check whether the work was already done.
+The complete card is ready for review. Missing details require clarification. A contradiction must be flagged rather than resolved by guessing. Flag a possible duplicate and check its exact revision. Fictional Q1 changes from three boxes to four: neither a proven repeat nor a separate enquiry. Keep both versions, flag the conflict and confirm the current revision. Do not overwrite or send.
 
 If AI invents a price, confirms a booking or closes a matter without review, stop and correct the instructions. A polished answer cannot substitute for a check. Include failed cases.
 
