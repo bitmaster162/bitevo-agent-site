@@ -1,0 +1,29 @@
+# BitEvo · Проверяйте причину, прежде чем засчитывать результат автоматизации / Verify the cause before crediting automation
+
+## Русский
+
+Один удачный результат в рабочем процессе ещё не означает, что его обеспечила автоматизация. Совпадение времени уведомления и появления результата может быть случайным. Для одного конкретного случая проверьте:
+
+1. Какой именно результат изменился и к какой задаче он относится.
+2. Какая попытка автоматизации могла его создать: тот же идентификатор задачи и попытки.
+3. Есть ли первичная запись о выполненном действии, которая связывает эту попытку с результатом.
+4. Не появилось ли само изменение раньше действия, которому вы его приписываете.
+
+Вымышленный пример. В 10:00 помощник прислал уведомление о ходе задачи A. В 10:00 на общей учебной доске появился готовый черновик задачи B. Уведомление относится к другой задаче; данных о том, кто создал черновик B, нет. Статус причины: НЕИЗВЕСТНА. Не записывайте черновик B в достижения помощника. Если в другом случае черновик уже был готов до автоматического действия, это действие не могло быть причиной его первоначального появления.
+
+Одинаковый идентификатор сам по себе тоже не доказывает причину: нужна запись конкретного действия и связь с результатом. Если связь подтверждена в одном случае, это не доказывает экономию времени или эффективность во всех остальных. Для таких выводов потребуется отдельное сопоставимое измерение.
+
+## English
+
+A successful outcome in a workflow does not establish that automation caused that outcome. An update and an outcome appearing at the same time might merely coincide. For one specific case, check:
+
+1. Which result changed and which task it belongs to.
+2. Which automation attempt could have created it: the matching task and attempt IDs.
+3. Whether a primary record of the completed action links that attempt to the outcome.
+4. Whether the outcome existed before the action credited with causing it.
+
+Fictional example: at 10:00 an assistant sent a progress notification for task A. At 10:00 a completed draft for task B appeared on a sample board. The notification concerns a different task, and no evidence says who created draft B. Cause: UNKNOWN. Do not credit draft B to the assistant. If a draft was already present before an automated action in another case, that action could not have caused its initial appearance.
+
+A matching ID alone does not prove the cause either: the specific action and its link to the outcome need evidence. Establishing that link for one case does not prove time savings or general effectiveness. Those require separate comparable measurements.
+
+These examples are invented; this is a review method, not a claim about a live workflow or measured business results.
