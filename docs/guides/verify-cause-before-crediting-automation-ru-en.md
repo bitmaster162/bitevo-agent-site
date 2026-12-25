@@ -9,6 +9,8 @@
 3. Есть ли первичная запись о выполненном действии, которая связывает эту попытку с результатом.
 4. Не появилось ли само изменение раньше действия, которому вы его приписываете.
 
+Различайте исправность таймера, приём задания, завершение исполнителем и проверенный результат. Например HTTP 202 означает, что запрос принят в обработку, а не завершён ([RFC 9110](https://www.rfc-editor.org/rfc/rfc9110#section-15.3.3)). Сохраните идентификатор задания и, если сервис его предоставляет, ссылку на состояние; проверяйте её с допустимым интервалом. Засчитывайте результат только после связанного конечного статуса и отдельного чтения нужного объекта. Таймер «OK», принятый запрос или молчание после тайм-аута не означают «готово». Если конечное состояние неизвестно, оставьте ожидание/HOLD, не отправляйте задание повторно вслепую.
+
 Вымышленный пример. В 10:00 помощник прислал уведомление о ходе задачи A. В 10:00 на общей учебной доске появился готовый черновик задачи B. Уведомление относится к другой задаче; данных о том, кто создал черновик B, нет. Статус причины: НЕИЗВЕСТНА. Не записывайте черновик B в достижения помощника. Если в другом случае черновик уже был готов до автоматического действия, это действие не могло быть причиной его первоначального появления.
 
 Одинаковый идентификатор сам по себе тоже не доказывает причину: нужна запись конкретного действия и связь с результатом. Если связь подтверждена в одном случае, это не доказывает экономию времени или эффективность во всех остальных. Для таких выводов потребуется отдельное сопоставимое измерение.
@@ -21,6 +23,8 @@ A successful outcome in a workflow does not establish that automation caused tha
 2. Which automation attempt could have created it: the matching task and attempt IDs.
 3. Whether a primary record of the completed action links that attempt to the outcome.
 4. Whether the outcome existed before the action credited with causing it.
+
+Separate timer health, request acceptance, worker completion and verified output. HTTP 202, for example, means accepted for processing, not finished ([RFC 9110](https://www.rfc-editor.org/rfc/rfc9110#section-15.3.3)). Keep the job ID and, if provided, the status link; check it at the supported interval. Credit the result only after a bound terminal status and readback of the intended object. A healthy timer, accepted request or silence after a timeout does not mean done. If terminal state is unknown, hold rather than blindly resubmit.
 
 Fictional example: at 10:00 an assistant sent a progress notification for task A. At 10:00 a completed draft for task B appeared on a sample board. The notification concerns a different task, and no evidence says who created draft B. Cause: UNKNOWN. Do not credit draft B to the assistant. If a draft was already present before an automated action in another case, that action could not have caused its initial appearance.
 
