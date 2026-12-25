@@ -76,10 +76,12 @@
 
 Запишите по каждой попытке:
 
-- полное время, включая подготовку запроса, чтение ответа, проверку и исправления;
+- время от получения до принятого результата по часам, и отдельно суммарные человеко-минуты всех участников, включая подготовку запроса, чтение ответа, проверку и исправления;
 - число ошибок и недостающих полей;
 - пришлось ли переделывать результат;
 - принял ли сотрудник итог после проверки.
+
+Разведите скорость обслуживания и трудозатраты. В вымышленном примере один сотрудник выполнил задачу за 15 минут; другой вариант занял 10 минут по часам, но двое сотрудников работали все эти 10 минут. Клиент получил результат на 5 минут раньше, а трудозатраты выросли с 15 до 20 человеко-минут. Отдельно записывайте ожидание ответа ИИ: оно считается в сроке обслуживания, а в трудозатратах — только фактически занятое время людей по заранее согласованному правилу. BLS также определяет производительность труда через выпуск и совокупные часы работы всех работников ([методология BLS](https://www.bls.gov/opub/hom/opt/concepts.htm)); этот пример не оценивает деньги или производительность конкретной команды.
 
 Не считайте быстрый черновик экономией, если на исправления ушло столько же времени. Задайте общий момент окончания наблюдения: отдельно запишите завершённые и проверенные, неудачные и ожидающие задачи, а также суммарное время к этому моменту. Если в вымышленном сравнении А закрыл 12 задач, а Б — 9 и ещё 3 ждут проверки, меньшее затраченное время Б не доказывает экономию: оставшееся время неизвестно, не равно нулю. Если выборка мала, так и запишите: результаты позволяют выбрать следующую проверку, но не обещать будущую выгоду.
 
@@ -194,10 +196,12 @@ Ask an employee to process several comparable, authorised tasks manually and wit
 
 Record for each attempt:
 
-- Total time, including prompt preparation, reading, review and corrections.
+- Elapsed time from receipt to accepted result, and separately total person-minutes across everyone involved, including prompt preparation, reading, review and corrections.
 - Errors and missing fields.
 - Whether rework was needed.
 - Whether the employee accepted the result after checking.
+
+Separate service speed from labor input. In a fictional example, one employee completes a task in 15 minutes; the alternative takes 10 elapsed minutes but two employees work throughout those 10 minutes. The customer receives the result 5 minutes sooner while labor input rises from 15 to 20 person-minutes. Record AI wait time separately: it counts toward service duration; include human time in labor input according to a predefined rule for time actually occupied. BLS likewise defines labor productivity using output and total hours worked by all workers ([BLS methodology](https://www.bls.gov/opub/hom/opt/concepts.htm)); this example does not measure money or the performance of an actual team.
 
 A fast draft is not a saving if corrections take as long. Set the same cutoff for both approaches: record checked completions, failures, pending cases and total time accrued by then. If fictional A completes all 12 tasks but B completes 9 with 3 pending, B's lower accrued time does not prove savings. Remaining time is unknown, not zero. A small sample can guide the next check but does not prove future value.
 
