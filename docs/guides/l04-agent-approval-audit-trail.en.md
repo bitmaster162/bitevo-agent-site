@@ -63,6 +63,8 @@ For each consequential call, preserve:
 - Independent verification method, observed target state and remaining unknowns.
 - Log access, retention and integrity provisions appropriate to the organisation.
 
+**Correlation is not authority.** HTTP `traceparent` and `tracestate` headers help link distributed trace events, but a trace identifier may come from an external client and sampled=1 does not guarantee a complete recorded trace. [W3C Trace Context, §§6–7](https://www.w3.org/TR/trace-context/#privacy-considerations) prohibits personal or sensitive data in these fields. Validate incoming headers and enforce local tracing policy at trust boundaries; separately create trusted executor attempt IDs and retain actor and approval bindings. Matching trace-id values do not prove authorization, a unique execution or an actual side effect. A missing trace does not prove no action occurred.
+
 An unkeyed digest alone does not anonymize data: predictable identifiers may be recovered by guessing possible values. If a log genuinely needs to link sensitive values, use a controlled pseudonym or keyed digest with separate key protection, limited access and retention; do not log secret keys, tokens or passwords even as ordinary hashes. This reduces risk, not a basis for releasing the log ([NIST SP 800-188, §§4.3.1–4.3.2](https://doi.org/10.6028/NIST.SP.800-188)).
 
 Do not equate a tool message saying "success" with proof that a customer record changed or an email was delivered. If the evidence is missing, state **NOT ESTABLISHED**. Logging infrastructure, models and policies may each fail independently; compare against the destination system where possible.
