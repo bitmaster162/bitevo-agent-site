@@ -12,6 +12,8 @@
 
 Сохраните неизменённый экспорт. Запишите источник, дату выгрузки, версию или контрольную сумму и границы: какие ветки, сообщения и вложения доступны. Если экспорт не показывает вложения, это неизвестность, а не доказательство их отсутствия.
 
+Если экспортов несколько, не считайте более новый автоматически полным продолжением старого. Google предупреждает, что изменения между запросом и созданием выгрузки могут не войти в архив ([справка](https://support.google.com/accounts/answer/3024190)). Запишите время запроса, создания (если известно), скачивания и последнюю реально найденную дату событий отдельно. Сопоставьте устойчивые ID и редакции; отдельно отмечайте повторяющиеся, изменившиеся и отсутствующие в новой выгрузке записи. Отсутствие точного совпадения не доказывает удаление. Сохраните обе исходные копии. Перед переносом рабочего пространства скачайте архив и проверьте нужные беседы, учитывая рекомендации [OpenAI по экспорту](https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data). Более поздняя дата или большее число строк не доказывают полноту резервной копии.
+
 В карточке решения укажите беседу, сообщение, роль автора и ветку. Храните отдельно просьбу, утверждение ассистента и подтверждённый результат. При новом экспорте проверяйте указатели заново. Повторную обработку считайте один раз только после сверки сохранённого результата; расхождение остановите на проверку вместо перезаписи.
 
 ## 2. Сверьте утверждения независимо
@@ -45,6 +47,8 @@ Finding similar wording is not enough. Before a full migration, check whether yo
 ## 1. Pin the archive version
 
 Keep the original export unchanged. Record its source, export date, version or checksum, and coverage: which branches, messages, and attachments are visible. If the export does not expose attachments, mark them unknown rather than absent.
+
+When you have multiple exports, do not assume a newer one is a complete append-only continuation. Google notes that changes between request and archive creation may be omitted ([guidance](https://support.google.com/accounts/answer/3024190)). Record request, creation (if known), download and latest actually observed event times separately. Reconcile stable IDs and revisions, keeping repeated, changed and unmatched records separate; absence of an exact match is not proof of deletion. Preserve both originals. Before moving a workspace, download the archive and check the conversations you need, following [OpenAI’s export guidance](https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data). A later date or larger row count alone does not certify a complete backup.
 
 On each decision card, retain the conversation, message, author role, and branch. Separate the request, the assistant's account, and the verified outcome. Check references again when the export changes. Count a retry only once, after reading back the saved result. If it differs, pause for review instead of overwriting it.
 
