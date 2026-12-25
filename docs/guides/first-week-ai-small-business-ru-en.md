@@ -93,6 +93,8 @@
 
 Есть три разумных решения. Если пользы пока нет или ошибки опасны, оставьте процесс ручным. Если полезен черновик, продолжайте пользоваться им с обязательной проверкой сотрудника. Если подготовка результата устойчива и есть измерения, обсудите небольшой следующий этап, но отдельно согласуйте доступ, допустимые действия, проверяющего и способ остановки.
 
+**Пауза сохраняется после улучшения черновика.** В вымышленном пилоте ответственный остановил обработку заявок версии 1; новая версия 2 прошла три учебные проверки. Это не снимает паузу. Даже отдельно согласованное снятие паузы именно для версии 2 возвращает её лишь на рассмотрение: подтвердите допустимый объём работы, повторно проверьте ранее корректные случаи и убедитесь, что сотрудник по-прежнему может отклонить результат и остановить процесс. Не возобновляйте внешние действия автоматически. [NIST AI RMF, MANAGE 2.4 и 4.1](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) описывает механизмы прекращения работы и человеческого вмешательства; этот пример с отдельным пересмотром является учебным правилом, а не обязательным алгоритмом NIST.
+
 Не расширяйте первый эксперимент на другие отделы автоматически. Особенно внимательно относитесь к платежам, бронированию, личным данным, правовым и медицинским решениям: помощь с текстом не даёт ИИ права действовать вместо специалиста.
 
 Перед использованием инструкции попросите коллегу прочитать её начало, затем убрать текст и своими словами назвать три вещи: что нужно сделать, какой результат получить и чего ИИ не должен делать автоматически. Если что-то непонятно, уточните формулировку, а не расширяйте полномочия. Это учебная проверка ясности, не оценка человека.
@@ -210,6 +212,8 @@ If using paid AI, set a spending cap beforehand and do not raise it automaticall
 Ask the responsible person whether the task became easier, the quality held up, errors can be detected before an external action, and exceptions have a clear owner.
 
 There are three reasonable decisions. If value is not yet visible or errors are risky, keep the manual process. If drafts help, continue using them with mandatory human checks. If drafting is stable and you have measurements, consider a small next step, with separate agreement on access, permitted actions, reviewers and how to stop.
+
+**A pause survives an improved draft.** In a fictional pilot, the responsible person pauses enquiry processing in version 1; the new version 2 passes three practice checks. The pause remains in force. Even separate clearance to lift it for version 2 only returns that version for review: confirm the permitted scope, recheck previously correct cases, and ensure an employee can still reject an output and stop the workflow. Do not resume external actions automatically. The [NIST AI RMF, MANAGE 2.4 and 4.1](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) addresses disengagement and human override mechanisms; separate re-review here is a practice rule, not an algorithm mandated by NIST.
 
 Do not expand automatically into other teams. Take particular care with payments, bookings, personal data, legal and medical decisions: helping with text does not give AI the right to act instead of a specialist.
 
