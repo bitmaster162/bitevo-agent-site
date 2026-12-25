@@ -3,7 +3,7 @@
   "kind": "bitevo-site-mutation-lease",
   "leaseId": "b86294a8-47d6-4978-a3a1-135b4b8c5ebb",
   "nonce": "f314ffdc-53e6-422e-adf9-fc1433b01e7a",
-  "state": "ACTIVE",
+  "state": "SEALED",
   "repositoryRemote": "https://github.com/bitmaster162/bitevo-agent-site.git",
   "targetRef": "refs/heads/main",
   "baseSha": "d4f5b8f118be801ce228263d45394dd1102464de",
@@ -11,10 +11,10 @@
   "session": "dependency-review-91aa10c",
   "worktree": "c:/tmp/bitevo-pr-91aa10c-20261225",
   "acquiredAt": "2026-12-25T22:12:15.037Z",
-  "updatedAt": "2026-12-25T22:12:15.037Z",
+  "updatedAt": "2026-12-25T22:12:39.717Z",
   "expiresAt": "2026-12-25T22:30:09.000Z",
-  "sealedHead": null,
-  "sealedTree": null,
-  "featureRef": null,
-  "predecessor": "a11809f132b60270d98007018e295a860048cf0f"
+  "sealedHead": "91aa10cba39b2637d5e84df8cbb3040ee4dc6bc0",
+  "sealedTree": "278a0064119c3b4524829ec735344551ef105b56",
+  "featureRef": "refs/heads/codex/refresh-site-and-mcp-locks-20261225",
+  "predecessor": "84caffe58ef54a34b3b1cab5d76db49dff8165fb"
 }
