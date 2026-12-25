@@ -39,10 +39,10 @@ equal(packageJson.version, '0.1.0', 'MCP package version exact');
 equal(packageJson.bin, { 'bitevo-authority':'src/index.mjs' }, 'stdio package bin exact');
 equal(packageJson.files, ['src','README.md'], 'future package allowlist excludes tests and local artifacts');
 equal(packageJson.dependencies?.['@modelcontextprotocol/server'], '2.3.0', 'official MCP server SDK pinned');
-equal(packageJson.dependencies?.zod, '4.6.5', 'zod pinned');
+equal(packageJson.dependencies?.zod, '4.6.7', 'zod pinned');
 equal(packageJson.devDependencies?.['@modelcontextprotocol/client'], '2.3.1', 'official MCP client pinned for smoke tests');
 equal(packageLock.packages?.['']?.dependencies?.['@modelcontextprotocol/server'], '2.3.0', 'lockfile server SDK exact');
-equal(packageLock.packages?.['']?.dependencies?.zod, '4.6.5', 'lockfile zod exact');
+equal(packageLock.packages?.['']?.dependencies?.zod, '4.6.7', 'lockfile zod exact');
 equal(packageLock.packages?.['']?.devDependencies?.['@modelcontextprotocol/client'], '2.3.1', 'lockfile client SDK exact');
 
 const toolNames = [...serverSource.matchAll(/registerTool\(\s*'([^']+)'/g)].map(match => match[1]);

@@ -42,8 +42,8 @@ check(workflow.includes("PUBLIC_MONITOR_TEST_CONFIRM: ${{ github.event_name == '
 check(workflow.includes('contents: read'), 'workflow repository contents permission is read-only');
 check(workflow.includes('actions: read'), 'workflow actions metadata permission is read-only');
 check(!workflow.includes('contents: write') && !workflow.includes('actions: write'), 'workflow grants no repository/actions write permission');
-check(workflow.includes('actions/checkout@v7'), 'workflow uses current checkout major');
-check(workflow.includes('actions/setup-node@v7'), 'workflow uses current setup-node major');
+check(workflow.includes('actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'), 'workflow uses current checkout major');
+check(workflow.includes('actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'), 'workflow uses current setup-node major');
 check(workflow.includes("node-version: '24'"), 'workflow uses Node 24');
 check(workflow.includes('id: slot'), 'workflow has explicit slot gate step');
 check(workflow.includes("if: github.event_name == 'schedule'"), 'slot gate applies to schedule only');
@@ -52,7 +52,7 @@ check(workflow.includes("if: github.event_name != 'schedule' || steps.slot.outpu
 check(workflow.includes('TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}'), 'workflow binds Telegram bot token secret');
 check(workflow.includes('TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}'), 'workflow binds Telegram chat id secret');
 check(workflow.includes('run: node scripts/monitor-public-endpoints.mjs'), 'workflow runs bounded monitor runtime');
-check(workflow.includes('uses: actions/upload-artifact@v4'), 'workflow persists bounded slot marker as Actions artifact');
+check(workflow.includes('uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02'), 'workflow persists bounded slot marker as Actions artifact');
 check(workflow.includes('retention-days: 1'), 'slot marker retention is one day');
 check(workflow.includes("if: always() && github.event_name == 'schedule' && steps.slot.outputs.should_run == 'true'"), 'slot marker persists even after a due monitor failure');
 check(!workflow.includes('repository_dispatch') && !workflow.includes('workflow_call'), 'workflow adds no remote trigger surface');
