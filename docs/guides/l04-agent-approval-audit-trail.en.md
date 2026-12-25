@@ -81,6 +81,8 @@ Use a synthetic account, dummy records and an isolated workspace, never unapprov
 4. Present a valid token with the wrong MCP audience: expect rejection before downstream execution.
 5. Simulate a timeout after a write attempt: reconcile target state before considering any retry.
 
+**Separate executor identity checks.** In [SPIFFE X.509-SVID](https://spiffe.io/docs/latest/spiffe-specs/x509-svid/), a workload identity appears in the certificate URI SAN, and verification requires the [trust bundle for the corresponding trust domain](https://spiffe.io/docs/latest/spiffe-specs/spiffe_trust_domain_and_bundle/). Authentication does not replace [application authorization](https://spiffe.io/docs/latest/microservices/envoy/). Under a fictional policy, `spiffe://example.org/team/reader` can only be considered for permitted reads: a correctly verified identity still needs an object-scope check; writes by that same identity are denied. A valid `spiffe://example.net/team/reader` with the same path but another trust domain does not match the policy. Unverified credentials are also denied. Record exact tested component revisions, trusted domain, expected identity and separate policy result; synthetic policy checks do not establish a live TLS handshake, granted authority or side effect. Do not use real keys for practice.
+
 Each record must distinguish **expected**, **observed** and **unobserved** behaviour. PASS applies only to the exact configuration and test that was run. FAIL requires evidence of the divergence. UNKNOWN means evidence was insufficient; it is not an implied PASS. Version, policy, fixtures, request, receipt and verifier output should be retained for reproducibility.
 
 ## 5. Keep retries and release decisions honest
