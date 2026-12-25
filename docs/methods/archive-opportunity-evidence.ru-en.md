@@ -17,6 +17,10 @@
 
 In this fictional example an idea and a demonstration exist. Neither a next-step assignment nor an outcome in a target group was recorded. A paired trial is a proposal, not a measured result: compare time to a *correct* source on matched questions; record wrong answers separately. Never convert an absent result into a failed trial.
 
+**Проверка скорости / Timing check.** Задайте одинаковый лимит времени и критерий правильного источника до испытания. Для каждого начатого задания отдельно отмечайте правильный ответ, ошибку или истечение лимита. Долю правильных считайте по всем начатым заданиям, время до верного источника — отдельно только для успешных, с указанием их числа. Не превращайте отсутствующее наблюдение в неудачу. В условном примере 9/10 верных ответов с медианой 40 с и 3/10 с медианой 20 с нельзя объявить общим выигрышем скорости второго метода. Код ниже форматирует только доли успеха, не время. [NISTIR 7742, шаблон оценки](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7742.pdf).
+
+Set the same time limit and criterion for a correct source before the trial. For every attempted task, distinguish a correct answer, an error and a timeout. Report the proportion correct over all attempts and time to the correct source separately for successful attempts, including their number. Missing observations are not failures. A fictional comparison of 9/10 correct with a 40-second median and 3/10 with a 20-second median does not establish an overall speed gain for the second method. The formatter below handles success proportions, not elapsed-time data. [NISTIR 7742 scoring template](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7742.pdf).
+
 ### Standalone reference / Автономный пример
 
 This pure formatter reads no files, opens no network connection and creates no tasks. Boolean inputs mean that the caller already checked the named fact. A missing result and a negative result are distinct. Unit/cohort comparability is intentionally strict; a human can document a new aligned protocol rather than silently pooling unlike results.
