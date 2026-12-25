@@ -34,6 +34,8 @@
 
 Не вставляйте в учебный чат телефоны, паспорта, банковские сведения, пароли, реальные договоры и переписку клиентов. Не подключайте почту, календарь, систему бронирования или рабочую базу ради первой пробы. Сначала достаточно учебных примеров и инструкции.
 
+Не отправляйте ИИ рабочую таблицу только потому, что скрыли столбцы. Microsoft предупреждает, что в книге могут остаться ссылки на внешние файлы, вложенные объекты и кэши сводных таблиц: инспектор обнаруживает их, но не всегда может удалить автоматически ([документация](https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks)). Для первой пробы вручную соберите новый минимальный учебный файл только из разрешённых значений, без формул, ссылок и истории; исходник не меняйте. Для PDF видимое закрашивание не заменяет применённое удаление текста и проверку скрытого содержимого ([Adobe](https://helpx.adobe.com/acrobat/desktop/protect-documents/redact-pdfs/sanitize.html)). Если копию нельзя проверить, не загружайте её.
+
 **Поручение ИИ:** «Составь карточку из этих сведений. Для отсутствующих полей напиши “нужно уточнить”. Используй только данные из примера и разрешённый список полей».
 
 **Готово, когда:** карточку можно проверить глазами и за минуту понять, что известно, а что нет.
@@ -147,6 +149,8 @@ Write short instructions that previously had to be explained verbally. What may 
 For a hotel enquiry exercise, use a fictional example: “Two nights, three guests, a quiet room preferred.” List only the fields an employee needs: dates, guest count, preferences and budget if supplied. Missing fields should remain open for clarification.
 
 Do not put phone numbers, passports, banking details, passwords, actual contracts or customer correspondence into a practice chat. Do not connect email, calendars, booking systems or work databases for the first exercise. Practice inputs and instructions are enough.
+
+Do not upload a working spreadsheet merely because columns are hidden. Microsoft documents that links to other workbooks, embedded objects and pivot-data caches may remain in a workbook, and the Document Inspector cannot remove them all automatically ([guidance](https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks)). For the first trial, build a fresh minimal practice file containing only authorized values, without formulas, links or history; keep the original untouched. In a PDF, visually covering text is not the same as applying redaction and checking hidden content ([Adobe](https://helpx.adobe.com/acrobat/desktop/protect-documents/redact-pdfs/sanitize.html)). If you cannot verify the copy, do not upload it.
 
 **Ask AI:** “Make a card from this information. Mark missing fields ‘needs clarification’. Use only the example and the approved field list.”
 
