@@ -57,11 +57,13 @@ Emit structured events from an executor or gateway that the model cannot silentl
 For each consequential call, preserve:
 - Correlation ID, attempt ID and the human or service identity executing the action.
 - Tool/MCP server, effective permissions and policy revision, **never the token value**.
-- Canonical target identifier and privacy-preserving argument digest or approved representation.
+- Canonical target identifier within the authorized scope and a minimal approved representation of arguments; where equality must be verified, retain protected evidence rather than unnecessary personal data.
 - Authorization result, approver reference where applicable and approval lifetime.
 - Attempt time, transport result, destination receipt and error category.
 - Independent verification method, observed target state and remaining unknowns.
 - Log access, retention and integrity provisions appropriate to the organisation.
+
+An unkeyed digest alone does not anonymize data: predictable identifiers may be recovered by guessing possible values. If a log genuinely needs to link sensitive values, use a controlled pseudonym or keyed digest with separate key protection, limited access and retention; do not log secret keys, tokens or passwords even as ordinary hashes. This reduces risk, not a basis for releasing the log ([NIST SP 800-188, §§4.3.1–4.3.2](https://doi.org/10.6028/NIST.SP.800-188)).
 
 Do not equate a tool message saying "success" with proof that a customer record changed or an email was delivered. If the evidence is missing, state **NOT ESTABLISHED**. Logging infrastructure, models and policies may each fail independently; compare against the destination system where possible.
 
