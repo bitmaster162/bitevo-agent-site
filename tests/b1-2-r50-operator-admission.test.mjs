@@ -303,7 +303,7 @@ const r50Ga4ConsentSha = Object.freeze({
 });
 function r50ProtectedShaAccepted(path, sha) {
   if (sha === r50ProtectedSources[path]) return true;
-  if (path === 'package-lock.json' && (sha === r50Node24LockSha || sha === r50DepsPatchMinorLockSha)) return true;
+  if (path === 'package-lock.json' && (sha === r50Node24LockSha || sha === r50DepsPatchMinorLockSha || sha === r50Astro7414LockSha)) return true;
   return (path === 'vercel.json' && sha === r50GuidesHeadersOnlySha) ||
     (path === 'vercel.json' && isExactRGapsSuccessor() && sha === r50Pr257ExactCspSha) ||
     (path === 'vercel.json' && isExactRGapsSuccessor() && sha === r50R11PriceCspSha) ||
@@ -326,6 +326,10 @@ const r50Node24LockSha = '4aa343921ad8dd97224312ef09e8e605ec015b39be5c357e1dc174
 // Security-only, exact lock successor: 7 verified non-major transitive dependency
 // updates from npm audit fix, no root package or protected source changes.
 const r50DepsPatchMinorLockSha = '1a7b01f909c675ca9b968f7b47e4ea6fc3bc00891574d8e41141bd1092379349';
+// A toolchain change moves both root digests together. The historic
+// combinations remain pinned, and mixed old/new pairs fail the test below.
+const r50Astro7414PackageDigest = '62c572317703c74b8a0c1d39b6c5f4bdd6db1ad16c4ec19e6f0cf4a654bdd852';
+const r50Astro7414LockSha = '96792f1599951797d3ce262e795bcc2606c4db8d7cb059d8bb1152cb91700b30';
 function r50PackageIsExact(candidate) {
   try {
     const copy = structuredClone(candidate);
@@ -334,7 +338,7 @@ function r50PackageIsExact(candidate) {
       || core.split(r50RequiredCommand).length !== 2) return false;
     copy.scripts['verify:core'] = core.slice(0, -r50RequiredSuffix.length);
     const observed = digest(JSON.stringify(copy));
-    return observed === r50PinnedPackageDigest || observed === r50Node24PackageDigest || observed === r50HydrogenPerfSeoPackageDigest;
+    return observed === r50PinnedPackageDigest || observed === r50Node24PackageDigest || observed === r50HydrogenPerfSeoPackageDigest || observed === r50Astro7414PackageDigest;
   } catch { return false; }
 }
 
@@ -367,11 +371,37 @@ test('R-GAPS-1 R50 exact pins admit only the new protected files and preserve hi
   assert.equal(r50ProtectedShaAccepted('vercel.json',r50RGapsSuccessorSha['src/layouts/Layout.astro']), false);
 });
 
+test('Astro 7.4.14 keeps the reviewed package, lock and verification scripts together',async()=>{
+  const pkg = JSON.parse(await readFile(new URL('../package.json',import.meta.url),'utf8'));
+  const readSha = async path => digest((await readFile(new URL('../'+path,import.meta.url),'utf8')).replace(/\r\n/g,'\n'));
+  assert.equal(await readSha('package-lock.json'), r50Astro7414LockSha);
+  const stripped = structuredClone(pkg);
+  stripped.scripts['verify:core'] = stripped.scripts['verify:core'].slice(0, -r50RequiredSuffix.length);
+  assert.equal(digest(JSON.stringify(stripped)), r50Astro7414PackageDigest);
+  const lock = JSON.parse(await readFile(new URL('../package-lock.json',import.meta.url),'utf8'));
+  assert.equal(pkg.dependencies.astro,'7.4.14');
+  assert.equal(lock.packages['node_modules/astro'].version,pkg.dependencies.astro);
+  for (const [path, sha] of Object.entries({
+    "mcp/bitevo-authority/package-lock.json": "88507630bde04aefc152071100c045d11f4aa8a025c049e11425bae178c76cb1",
+    "mcp/bitevo-authority/package.json": "0fee15ccc55a3cc37c41b84e19596941599cd32436d4fc6077151b3fb9b674aa",
+    "scripts/sitemap-currentness.mjs": "49e6354e70e56c27b380662bd641c6a6af22a8df65a0123e3449303ecae06785",
+    "scripts/verify-f1-4-bitevo-authority-mcp-r1.mjs": "f5a71a8d1267052e1591b2db46f05c7873f4599fe2dc345d802cd96a6c93037e",
+    "scripts/verify-scope-handoff-r1-runtime.mjs": "ec7442b5f08ba8c80a0ad2aa86533a607341d2da6b0f17a8810c13da8f4dabe4"
+  })) {
+    assert.equal(await readSha(path),sha,path);
+  }
+  for (const mutate of [p=>{delete p.overrides;},p=>{p.dependencies.astro='7.4.13';},
+    p=>{p.overrides['@vercel/cli-config@0.3.0'].zod='4.1.11';}]) {
+    const changed = structuredClone(pkg);
+    mutate(changed);
+    assert.equal(r50PackageIsExact(changed),false);
+  }
+});
 test('Node 24 isolated successor is pinned and cannot admit unrelated package or lock edits',async()=>{
   const pkg = JSON.parse(await readFile(new URL('../package.json',import.meta.url),'utf8'));
   const raw = (await readFile(new URL('../package-lock.json',import.meta.url),'utf8')).replace(/\r\n/g,'\n');
   const lock = JSON.parse(raw);
-  assert.ok(digest(raw)===r50Node24LockSha || digest(raw)===r50DepsPatchMinorLockSha, 'only exact historic or reviewed patch/minor lock SHA');
+  assert.ok(digest(raw)===r50Node24LockSha || digest(raw)===r50DepsPatchMinorLockSha || digest(raw)===r50Astro7414LockSha, 'only exact historic or reviewed toolchain lock SHA');
    if(digest(raw)===r50DepsPatchMinorLockSha){
      const versions=Object.freeze({'node_modules/@vercel/blob/node_modules/undici':'6.29.1','node_modules/nanoid':'3.3.20','node_modules/postcss':'8.5.32','node_modules/smol-toml':'1.9.1','node_modules/source-map-js':'1.2.2','node_modules/undici':'8.12.4','node_modules/zod':'4.6.7'});
      for(const [name,expected] of Object.entries(versions))assert.equal(lock.packages[name].version,expected, 'approved security-only lock entry '+name);

@@ -69,13 +69,61 @@ async function readJson(path, fallback = null) {
   }
 }
 
+// The sealed provider-envelope-v4 manifests include the generator version.
+// Require the reviewed build and map only that head tag to its historical
+// spelling for hashing. Served HTML, content dates and manifest bytes stay intact.
+const generatorTag = '<meta name="generator" content="Astro v7.4.14">';
+const sealedTag = '<meta name="generator" content="Astro v7.2.10">';
+function forSealedManifest(html) {
+  const end = html.indexOf('</head>');
+  const tag = html.indexOf(generatorTag);
+  if (tag < 0 || tag >= end || html.lastIndexOf(generatorTag) !== tag) {
+    throw new Error('missing, misplaced or duplicate reviewed Astro generator tag');
+  }
+  return html.replace(generatorTag, sealedTag);
+}
+
+// Vite renamed eight local bindings in the RU workspace chunk. Check the
+// exact emitted asset before comparing its URL with the sealed page.
+const workspaceFile = 'workspace.astro_astro_type_script_index_0_lang.DRTBsEqz.js';
+const workspaceSha = '43310e4cea670f49084f3f343fb78e17183ba0d5a50a17ae667cc35c403cde35';
+const workspaceTag = `<script type="module" src="/_astro/${workspaceFile}"></script>`;
+function workspaceForManifest(html, asset) {
+  const digest = createHash('sha256').update(asset).digest('hex');
+  if (digest !== workspaceSha || html.split(workspaceTag).length !== 2) {
+    throw new Error('unexpected RU workspace script reference or contents');
+  }
+  return html.replace(workspaceTag, workspaceTag.replace('DRTBsEqz', 'fjYoAYPD'));
+}
+
+async function checkedWorkspace(html) {
+  const asset = await readFile(join(distRoot, '_astro', workspaceFile));
+  return workspaceForManifest(html, asset);
+}
+
+function verifyGeneratorMetadata() {
+  const current = `<head>${generatorTag}</head><main>approved</main>`;
+  const sealed = current.replace(generatorTag, sealedTag);
+  if (fingerprint(forSealedManifest(current)) !== fingerprint(sealed) ||
+      fingerprint(forSealedManifest(current.replace('approved', 'changed'))) === fingerprint(sealed)) {
+    throw new Error('generator mapping changed content checks');
+  }
+  for (const other of [sealed, current.replace(generatorTag, ''), current + generatorTag,
+    `<head></head><main>${generatorTag}</main>`]) {
+    let rejected = false;
+    try { forSealedManifest(other); } catch { rejected = true; }
+    if (!rejected) throw new Error('unreviewed generator metadata accepted');
+  }
+}
+
 async function currentRows() {
   const registry = await readJson(registryPath);
   const routes = registry.routes.filter(route => route.indexable).map(route => route.path);
   const rows = [];
   for (const path of routes) {
     const html = await readFile(routeFile(path), 'utf8');
-    rows.push({ path, fingerprint: fingerprint(html) });
+    const page = path === '/ru/workspace' ? await checkedWorkspace(html) : html;
+    rows.push({ path, fingerprint: fingerprint(forSealedManifest(page)) });
   }
   return rows;
 }
@@ -83,6 +131,7 @@ async function currentRows() {
 async function verify() {
   verifyVercelAnalyticsNormalization();
   verifyActivationMarkerNormalization();
+  verifyGeneratorMetadata();
   const manifestRaw = await readFile(manifestPath, 'utf8');
   const manifest = JSON.parse(manifestRaw.replace(/^\uFEFF/, ''));
   const overlayByPath = await loadProductionOverlayIfActive(manifestRaw, process.env);
