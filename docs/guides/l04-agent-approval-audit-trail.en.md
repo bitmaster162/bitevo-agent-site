@@ -65,6 +65,8 @@ For each consequential call, preserve:
 
 Do not equate a tool message saying "success" with proof that a customer record changed or an email was delivered. If the evidence is missing, state **NOT ESTABLISHED**. Logging infrastructure, models and policies may each fail independently; compare against the destination system where possible.
 
+**Collaboratively edited data.** Independent readback establishes observed state, not automatically its author. Google Sheets documents that `spreadsheets.batchUpdate` applies the requested updates atomically, while concurrent collaborator changes can affect final state ([API](https://developers.google.com/workspace/sheets/api/reference/rest/v4/spreadsheets/batchUpdate)). Drive's `lastModifyingUser` describes the last file-level modification rather than each cell's writer ([API](https://developers.google.com/workspace/drive/api/reference/rest/v3/files)). Keep before and after snapshots, approved change scope, exact attempt ID and bound executor receipt separately. If the expected values are already present after a cancelled request but other changes also occurred, record state and actor attribution separately. Do not credit matching cells to the agent or roll back another person's work without separate verification and authorization.
+
 ## 4. Run negative tests before granting consequential access
 
 Use a synthetic account, dummy records and an isolated workspace, never unapproved customer or production data. The [OWASP DevSecOps guidance for agent and MCP security](https://owasp.github.io/DevSecOpsGuideline/2-Process/2-2-Develop/2-2-5-AI-Agent-and-MCP-Security/) also recommends narrowly authorised tools, exact-action approval and audit evidence.
