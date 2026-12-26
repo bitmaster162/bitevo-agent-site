@@ -54,6 +54,8 @@
 
 **Готово, когда:** сотрудник сразу видит, что можно использовать, а что ещё требует проверки.
 
+**Контакт найден — это ещё не подходящий адресат и не разрешение написать.** В вымышленном списке контактов сайт публикует адрес службы поддержки, а цель черновика — предложение о партнёрстве. Совпадение домена и найденная запись MX показывают лишь часть технических сведений о доставке. [RFC 5321, §5.1](https://www.rfc-editor.org/rfc/rfc5321.html#section-5.1) описывает выбор почтового узла, а не подтверждение конкретного ящика, роли получателя или согласия на письмо; отсутствие явной MX-записи тоже не всегда означает невозможность маршрутизации. Раздельно записывайте точную страницу и назначение контакта, статус технической проверки домена, пригодность адресата для цели и разрешение на отправку. Если найден только адрес поддержки либо назначение неизвестно — HOLD, а не готовый лид. Без отдельного разрешения не отправляйте даже тестовое письмо для проверки доставки. Это упражнение подготовки черновика, не правовая оценка рассылки.
+
 ## День 5. Проверьте, что произойдёт при ошибке
 
 Обычный случай проверен? Теперь подготовьте четыре учебных варианта. В первом есть все сведения. Во втором нет важных данных. В третьем условия противоречат друг другу. В четвёртом повторяется уже рассмотренная заявка.
@@ -177,6 +179,8 @@ For the task chosen on Day 1, create a single draft using a safe example. Do not
 **Ask AI:** “Create a draft from the approved instructions. First list the information used, then identify the questions a human must decide. Send nothing.”
 
 **Ready when:** the employee can see what is usable and what still requires review.
+
+**Finding a contact establishes neither recipient suitability nor permission to write.** In a fictional contact list, a website publishes its support address, while the draft concerns a partnership proposal. A matching domain and an MX record establish only part of the technical routing information. [RFC 5321, §5.1](https://www.rfc-editor.org/rfc/rfc5321.html#section-5.1) describes selecting a mail host, not verifying an individual mailbox, the recipient's role or consent to a message; absence of an explicit MX record does not invariably preclude routing. Record the exact contact page and stated purpose, domain-check status, recipient suitability and send authorization separately. With only a support address or unknown purpose, retain HOLD rather than counting a ready lead. Do not send even a delivery-test email without separate authorization. This is a draft-preparation exercise, not a legal assessment of outreach.
 
 ## Day 5. Check what happens when things go wrong
 
