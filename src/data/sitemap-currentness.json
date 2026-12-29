@@ -449,13 +449,13 @@
     },
     {
       "path": "/ru/start",
-      "lastmod": "2026-11-19",
-      "fingerprint": "sha256:456da6e1b41034045191531558119b4abde1eb539ec6407fef9221daae90e5e4"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:78d9a885b7bdd554645f6d0fe68c70964c46a28d52bd6913b163810fbffe4fdf"
     },
     {
       "path": "/ru/entry-audit",
-      "lastmod": "2026-11-19",
-      "fingerprint": "sha256:e37d75ee0f1f7fe097a4d695e6e4b3bc385a0a4e98adc30b55361ace1e00e5e6"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:a7e52441729f3daf11419ce2a4e6905d4c1708045bf0080aa99f4d872deb9129"
     },
     {
       "path": "/ru/entry-audit-vs-pentest-ai-security-grc",
@@ -464,28 +464,28 @@
     },
     {
       "path": "/ru/control-validation",
-      "lastmod": "2026-11-14",
-      "fingerprint": "sha256:417e67b5ddee7c1c1b7cd9a1af4e3adee6a193af9f77e99c1d40ae1a71bc6cd9"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:3f4467731b9410a73aaa8856158d229e439257cbd72f64ee71e0e81178e99eea"
     },
     {
       "path": "/ru/evidence-readiness",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:f1e2b88774cee2d1800ba8fb8630357fb829f88ff0ed4b3fa30c9503345abe86"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:4dde2bdc843ceeece0fbf8a7aa1d6492ae426f22e9bd0322ba4296cc5683bfb4"
     },
     {
       "path": "/ru/build/exception-workflow-diagnostic",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:172031f2b2a6255d1530bf340dcaec1652df6563d16e9ec009659d1958ce9ddf"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:da94b7e9e628ba14edb6eb051ac0eb84f8abcaa19bbd7184f7ba6c1e12053451"
     },
     {
       "path": "/ru/build/hr-workflow-diagnostic",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:08f44fa73661cf4a73c74e7129f37fb809e090125a2a2141b96c16766217c566"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:00cf140ee34bfd2e1225efd38dab6f8bc3f1570051a231798cbdbd52a52dfe9e"
     },
     {
       "path": "/ru/build/workflow-value-example",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:c550d6de0c0410e8b70bd84bb22376f335c79917169c0d8bf4f797216e143df4"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:d8514b6d597c5f9e643ed65bbc1b8ed90a19ae65060826499d98f1de84ab9e68"
     },
     {
       "path": "/ru/build/workflow-baseline-worksheet",
@@ -514,18 +514,18 @@
     },
     {
       "path": "/ru/mcp-governance",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:02d1020778afa5dbfdb35d28035c86ff64225b375078eb3c395c164803d7a0d2"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:185f7bcfb07ee7632d70dce9895fef67f286e18d34fbd059101ad05bea3dc873"
     },
     {
       "path": "/ru/coding-agent-governance",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:f82641c64f08e7e8c1fb8d5e367291e1181f01d21021d1195f95dc42cef25a9e"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:ecdeeb03cf445b9d1b7e560cd77a6da3f7d2e134e06aacf94ecf055db7ee9344"
     },
     {
       "path": "/ru/failure-recovery",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:4ff0e812deb40058abbb58472e71cfd834ecb2334849790c950c560ab050867f"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:1fc02563f8df530ed2631de6fd53fc140127eb6046548ad3c45221de234fae43"
     },
     {
       "path": "/ru/agent-loop-cost-calculator",
@@ -534,53 +534,53 @@
     },
     {
       "path": "/ru/phuket-ai-workflow",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:c3d806adf3e2f01bec8e4995816652ccb89e6b2f060eb66ddc9e0dad9c45fd7a"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:eab37f5b309b71f79ec65ebb52b95572dccd3ee8bdc5302a74c4d79a6fc2c7b7"
     },
     {
       "path": "/ru/mcp-governance-checklist",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:21a1d5c69df9a4d7a9c7ce5ac462d24ad52de5e6314eb938d71f707d8ca37ee0"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:1d917cd496e6ebc80774e2d8be088b8e90d46e3b1173b0090a2f0837e040fae6"
     },
     {
       "path": "/ru/agent-identity-worksheet",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:f6d31e78102a7fca3d49e5de12ac70880a924a7bd42e58a27499da9f05f005b7"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:2f556e3377121bb1ba7e8fad5888cdd53053704042c84140d949db01cde1a307"
     },
     {
       "path": "/ru/trust-evidence-template",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:1f1be4367304d916ef1c641f0aeca0eeccd8f79739840723faccc40af08af907"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:5950af89359712af5957a9da4504df7efad4fd19ff54cca3ca55970d205a30ac"
     },
     {
       "path": "/ru/sample-audit",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:b557d854e4afe57da1b546d7f9910c5ad999b396246328b68ea2150308004eea"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:cbf1ffc8e896d36ce8c7931feeedad78d93cbb6cd8f10b4b31cd6d97a56f1da1"
     },
     {
       "path": "/ru/sample-message",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:dcabb66d2ab987602efb4ccf0f90aff4c0edf0d3a5d5dcc73b4a994876a91175"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:5e556649ceb9451e539c0e65ede388ff518d8a0579c58292464705aa631fdbfa"
     },
     {
       "path": "/ru/sample-deployment",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:66596f6511482b13d42ffbb75aa3811260f2dea0d2b2e50443aa94a4e4432f27"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:d4de722775d2a5977705a9cfd9fbcf5e022f91699fedf49564fd8ba7f4fc8570"
     },
     {
       "path": "/ru/security",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:74f1ec5600d268ebf5fa2728a4730a3124ef9f69fdfe72e234bdcfa6117abf5d"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:fda465c6e953c934a9674d683f4bb8c00d0679380d206930f4d4b4131b60ae24"
     },
     {
       "path": "/ru/operator",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:e6fd4a877f84eb14d85788c4a2c72d82bb72d937c653a0987ef01f7b58c43bdd"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:2548a66c0134cb7edb773e2540bb53256c4b2e667fbcca93b4a77889dd643b1c"
     },
     {
       "path": "/ru/ai-skill-lab-sample",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:740c90e492caed7c344bd12533c03518ae9bbe9fd4088c33a3accdc4ebaa7e57"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:1320d83dfc8f8cb17238aee4d236455550a1463de83ef7f534b3d1a05321e1bc"
     },
     {
       "path": "/ru/owasp-agentic-top-10",
@@ -599,43 +599,43 @@
     },
     {
       "path": "/ru/guides/security-sandboxing",
-      "lastmod": "2026-11-14",
-      "fingerprint": "sha256:b4a767a3a4ba177bd0e64c9e927ffba7e0df67db865c49c153b6e1e236de6972"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:ff1ce07b9eb4ad0377f08712c4a015ce543aa2a5bbf97340fd8075f75fff6d67"
     },
     {
       "path": "/ru/guides/fleet-coordinator-drift-monitoring",
-      "lastmod": "2026-11-14",
-      "fingerprint": "sha256:cce0882d881cd6dbcf7675202fe9d7b163daa18580688eebdd07ef2765b30a87"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:d9e2fd12e4100a7a058c5aed8be7192f63141dd32e0dad3d437510d54a02654e"
     },
     {
       "path": "/ru/guides/d3-tool-io-bridge-contract",
-      "lastmod": "2026-11-14",
-      "fingerprint": "sha256:dd382e3ee69e0cc61d1a66dd87e98640236ce6b264fb097e3567590d56d37a72"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:ed3812c9e640be354b1cc9412c8b53fa804a46d7baafd32f9c74e94983f35c00"
     },
     {
       "path": "/ru/ruap",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:f63bb955c618a8505c06f838e3db0f7666ebb1e01816f0230f6c5bea12032105"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:68e02e527033232b884121865998039f27e1cd428a8d71d520072e5892d80396"
     },
     {
       "path": "/ru/consequential-actions",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:d036ef8cefec9886329c7d173ad6df0720acc73192bfad96e92331e63f061677"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:1b9cb479e90d1627f8f4652888203f7d1d0b4e0d94751393e86c6db03033d14e"
     },
     {
       "path": "/ru/commerce-action-validation",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:8d41ceb264979c5e36827dbb851dac7859740fd93e98be16c394c4a7d4d3af48"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:43ebfee5d494ce1fb87a7e597686571ec2ba0d776d8043ce75c2ca75388b42a8"
     },
     {
       "path": "/ru/reservation-action-validation",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:5f6ba612f49f7cf469fdf02c75f31b42f0b61ac1cce6c80066f574543b52cddb"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:11aec29517651713074aefea0c2ae0acd9b26571cd868cf29abcad6633625324"
     },
     {
       "path": "/ru/regulated-service-action-validation",
-      "lastmod": "2026-10-13",
-      "fingerprint": "sha256:6c3d9cd7a7e08386c1d16d82e62fb71de71b4cd014b1b0529e4d54addd148c67"
+      "lastmod": "2026-12-29",
+      "fingerprint": "sha256:8a03b490cd0cfe6f26cae48813ff1f268fff0b0258ebc41cb7fcbc8395c2550a"
     },
     {
       "path": "/contact",

@@ -301,10 +301,12 @@ const r50Ga4ConsentSha = Object.freeze({
   'src/pages/ru/privacy.astro': '373f1be4a8c4804531ac00ae570302531c8b0e7c09ff55d74926e05da864069c',
   'vercel.json': '89a23c5e36859fb670172addbbb1ffd64b909b5d26ad3cb29d0ec532ef3fbae9'
 });
-// 2026-12-22 S2-06: EN /entry-audit BreadcrumbList JSON-LD parity + exact inert JSON-LD CSP hash.
+// 2026-12-29 MARK_1224_0320 item 2: exact inert JSON-LD CSP hash rotation for /ru/phuket-ai-workflow plain-copy update.
+const r50RuPhuketPlainCopyCspSha = '8cd9253a2bd47fefa9aebaeffc8f61ea9505b5732434ccbcc534b14f6047a761';
+// 2026-12-30 S2-06 join onto #279: EN /entry-audit BreadcrumbList JSON-LD parity + exact combined CSP hash.
 const r50S206EnBreadcrumbSha = Object.freeze({
   'src/layouts/Layout.astro': '082407199b09f71b4dd26ccc6dc48fda9d9237adc9bb9eb7dea75c5d210ea258',
-  'vercel.json': 'bce39295399671170b21235e2455737343d43c2bf54346ed01b1ad58ae444a78'
+  'vercel.json': 'bddceb80d777816422f4e5d94cb96f37e38eeda910c5ef91e714982a92434afa'
 });
 function r50ProtectedShaAccepted(path, sha) {
   if (sha === r50ProtectedSources[path]) return true;
@@ -314,6 +316,7 @@ function r50ProtectedShaAccepted(path, sha) {
     (path === 'vercel.json' && isExactRGapsSuccessor() && sha === r50R11PriceCspSha) ||
     (isExactRGapsSuccessor() && r50R11AuditExactSha[path] === sha) ||
     (isExactRGapsSuccessor() && r50Ga4ConsentSha[path] === sha) ||
+    (path === 'vercel.json' && isExactRGapsSuccessor() && sha === r50RuPhuketPlainCopyCspSha) ||
     (isExactRGapsSuccessor() && r50S206EnBreadcrumbSha[path] === sha) ||
     (path === 'vercel.json' && isExactRGapsSuccessor() && sha === r50R11ArticleSchemaCspSha) ||
     (path === 'vercel.json' && isExactRGapsSuccessor() && sha === r50HydrogenVisionCspSha) ||
@@ -403,7 +406,7 @@ test('Node 24 isolated successor is pinned and cannot admit unrelated package or
 });
 test('Guides API header-only R50 successor is pinned, JSON and noindex on exact path',async()=>{
   const raw = (await readFile(new URL('../vercel.json',import.meta.url),'utf8')).replace(/\r\n/g,'\n');
-  assert.ok(digest(raw) === r50GuidesHeadersOnlySha || (isExactRGapsSuccessor() && (digest(raw) === r50Pr257ExactCspSha || digest(raw) === r50R11PriceCspSha || digest(raw) === r50R11AuditExactSha['vercel.json'] || digest(raw) === r50R11ArticleSchemaCspSha || digest(raw) === r50HydrogenVisionCspSha || digest(raw) === r50Ga4ConsentSha['vercel.json'] || digest(raw) === r50S206EnBreadcrumbSha['vercel.json'])), 'only an exact reviewed Vercel CSP hash');
+  assert.ok(digest(raw) === r50GuidesHeadersOnlySha || (isExactRGapsSuccessor() && (digest(raw) === r50Pr257ExactCspSha || digest(raw) === r50R11PriceCspSha || digest(raw) === r50R11AuditExactSha['vercel.json'] || digest(raw) === r50R11ArticleSchemaCspSha || digest(raw) === r50HydrogenVisionCspSha || digest(raw) === r50Ga4ConsentSha['vercel.json'] || digest(raw) === r50RuPhuketPlainCopyCspSha || digest(raw) === r50S206EnBreadcrumbSha['vercel.json'])), 'only an exact reviewed Vercel CSP hash');
   assert.ok(r50ProtectedShaAccepted('vercel.json',digest(raw)));
   assert.equal(r50ProtectedShaAccepted('vercel.json','0'.repeat(64)),false);
   assert.ok(r50ProtectedShaAccepted('vercel.json',r50GuidesHeadersOnlySha));
