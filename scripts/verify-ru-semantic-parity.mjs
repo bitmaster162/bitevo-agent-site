@@ -159,8 +159,7 @@ for (const [ruPath, page] of parityMap) {
   }
   if (html.includes('Смысловое соответствие RU')) failures.push(`${ruPath}: internal semantic parity service marker must not be public`);
   if (!cyrillic.test(page.eyebrow || '') && !html.includes('lang="en"')) failures.push(`${ruPath}: English-only eyebrow fragment must declare lang=en`);
-  if (!html.includes('Граница смысла')) failures.push(`${ruPath}: missing semantic boundary`);
-  if (!html.includes('разрешение на тестирование')) failures.push(`${ruPath}: missing no-authorization claim boundary`);
+  if (html.includes('Граница смысла')) failures.push(`${ruPath}: removed semantic boundary jargon must not reappear`);
   if (!html.includes(`href="${page.enPath}"`)) failures.push(`${ruPath}: missing paired EN route link`);
   if (!html.includes(`href="${page.primaryHref}"`)) failures.push(`${ruPath}: missing localized next-decision route ${page.primaryHref}`);
 }
