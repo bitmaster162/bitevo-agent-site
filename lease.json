@@ -3,7 +3,7 @@
   "kind": "bitevo-site-mutation-lease",
   "leaseId": "05152e55-1547-4748-b19f-00d5382cda72",
   "nonce": "fbf242ba-4eeb-4278-97a3-cae55d766cfb",
-  "state": "SEALED",
+  "state": "RELEASED",
   "repositoryRemote": "https://github.com/bitmaster162/bitevo-agent-site.git",
   "targetRef": "refs/heads/main",
   "baseSha": "b614144ac44069f0fba1eea092dea2c6239c8ccf",
@@ -11,10 +11,12 @@
   "session": "agy-l01-pr277-20261230",
   "worktree": "d:/_build_tmp/agy_l01_bitevo_s2_06_20261222",
   "acquiredAt": "2026-12-29T21:27:50.790Z",
-  "updatedAt": "2026-12-29T21:30:07.684Z",
+  "updatedAt": "2026-12-29T21:43:25.254Z",
   "expiresAt": "2026-12-29T22:12:46.715Z",
   "sealedHead": "aa26c4ca1b27198655f5fd9c05d0bf3ac583c0d4",
   "sealedTree": "48401212ab485398a31714db908481a5cf7e2589",
   "featureRef": "refs/heads/feat/l01-en-entry-audit-breadcrumb-s2-06-20261222",
-  "predecessor": "8c65429098b2b7cc221cd465f878ecd7ed48da5d"
+  "predecessor": "dca72a00739bc75c488225a63d7bf225bb7385be",
+  "releasedAt": "2026-12-29T21:43:25.256Z",
+  "releaseReason": "pr277_merged"
 }
