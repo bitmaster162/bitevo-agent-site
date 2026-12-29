@@ -2,8 +2,8 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { evaluateScopeHandoffActivation, SCOPE_HANDOFF_R1_PRODUCTION_PROJECT_ID, SCOPE_HANDOFF_R1_PRODUCTION_ACTIVATION_MODE } from '../src/lib/scope-handoff-r1/activation.js';
 
-export const BASE_SHA='0528e2ed73a81505fc329f576ff1cf3cd5862f50778e9d0790f588f2d4e6bd40';
-export const OVERLAY_SHA='15bfd5908301738fefe0f523387f306e4cf0480119863eca684965f8411b17b9';
+export const BASE_SHA='e2d353161a0d1016112368951c38e952265da0f49c82a252ce9e8a48d2399277';
+export const OVERLAY_SHA='46bda8417216c09be875e0d3146329a9ff8712eb46e2ddef2d25f17568b5ca7e';
 export const SCOPE_PATHS=Object.freeze([
   '/','/start','/pricing','/entry-audit','/mapper','/diagnostic','/audit-intake',
   '/ru','/ru/pricing','/ru/mapper','/ru/diagnostic','/ru/audit-intake','/ru/start','/ru/entry-audit'

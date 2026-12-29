@@ -130,6 +130,7 @@ const sameAs = [
 
 const routeByPath = new Map((routeRegistry.routes ?? []).map((route) => [route.path, route]));
 const breadcrumbEligible =
+  (lang === 'en' && selfCanonicalPath === '/entry-audit') ||
   selfCanonicalPath.startsWith('/build/') ||
   selfCanonicalPath.startsWith('/audit/') ||
   selfCanonicalPath.startsWith('/ru/');
