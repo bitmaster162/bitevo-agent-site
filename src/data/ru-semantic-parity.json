@@ -169,17 +169,17 @@
       "slug": "phuket-ai-workflow",
       "enPath": "/phuket-ai-workflow",
       "category": "SPECIALIST",
-      "eyebrow": "PHUKET · LOCAL IMPLEMENTATION",
-      "title": "Локальный AI workflow pilot — отдельный implementation path, не новый audit tier.",
-      "metaTitle": "Пилотный AI-воркфлоу на Пхукете — BitEvo",
-      "description": "Русская parity-поверхность Phuket AI Workflow как отдельного local specialist implementation path, подчинённого общей BitEvo commercial hierarchy.",
+      "eyebrow": "ПХУКЕТ · ЖИЛЬЁ И ОТЕЛИ",
+      "title": "Заявка клиента приходит менеджеру готовой карточкой",
+      "metaTitle": "Заявки с ИИ на Пхукете: пилот 15 000 бат — BitEvo",
+      "description": "Настраиваем один поток входящих заявок для отелей, вилл и агентств Пхукета: ИИ задаёт утверждённые вопросы и передаёт карточку сотруднику.",
       "points": [
-        "Это локальный implementation pilot, а не замена global Free → Entry → Primary audit ladder.",
-        "Scope и claims должны оставаться ограниченными конкретным локальным workflow и согласованным эффектом.",
-        "Наличие локальной implementation route не создаёт автоматическую testing или production authority."
+        "Что вы получаете: один поток заявок из канала, который у вас уже есть, утверждённые ответы и вопросы, карточку с датами, числом гостей, пожеланиями и бюджетом, уведомление менеджеру.",
+        "Чего мы не делаем: не пишем людям первыми, не собираем контакты из чужих групп, не выдаём ИИ за человека, не решаем за вас о продаже или брони.",
+        "Цена: 15 000 бат за пилот, для первых трёх клиентов. На звонке выбираем один поток и решаем, подходит ли вам пилот."
       ],
       "primaryHref": "/ru/consulting",
-      "primaryLabel": "Открыть услуги"
+      "primaryLabel": "Обсудить пилот"
     },
     {
       "slug": "mcp-governance-checklist",

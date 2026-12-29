@@ -1,7 +1,7 @@
 {
   "schema": "bitevo.sitemap-currentness.production-overlay/v1",
   "normalization": "provider-envelope-v4",
-  "base_manifest_sha256": "876b36853e7da32562f1e3401013932f6f5b6656469cb4385f64128005df77f5",
+  "base_manifest_sha256": "0528e2ed73a81505fc329f576ff1cf3cd5862f50778e9d0790f588f2d4e6bd40",
   "production_project_id": "prj_U2iHyiwhJlO33r0u4uN65PpdzEiv",
   "activation_mode": "production_scope_review_r1",
   "routes": [
@@ -67,12 +67,12 @@
     },
     {
       "path": "/ru/start",
-      "lastmod": "2026-11-19",
+      "lastmod": "2026-12-29",
       "fingerprint": "sha256:6245181783f38ad4aac47646df683615b8acd8d2d854688cf0243dbe19f8873a"
     },
     {
       "path": "/ru/entry-audit",
-      "lastmod": "2026-11-19",
+      "lastmod": "2026-12-29",
       "fingerprint": "sha256:24bf828d7257c060b3d1d960e26d52c0467cad465d87393e9ae1602f7bdd713c"
     }
   ]
