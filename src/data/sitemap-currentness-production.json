@@ -23,7 +23,7 @@
     {
       "path": "/entry-audit",
       "lastmod": "2026-12-22",
-      "fingerprint": "sha256:b9e9031fff5ecd19c061d30297601718988dcdc8b932204c6d8a6d56ab7e4fb0"
+      "fingerprint": "sha256:1bb1178e0b5c21d56ce69c519cd0fb0b8c3c3eeecbccc399ac765eada8c38e62"
     },
     {
       "path": "/mapper",
@@ -68,12 +68,12 @@
     {
       "path": "/ru/start",
       "lastmod": "2026-12-29",
-      "fingerprint": "sha256:6245181783f38ad4aac47646df683615b8acd8d2d854688cf0243dbe19f8873a"
+      "fingerprint": "sha256:c4287a2592902797159a4722e96f03de9b21f2319d24c33ee766829f576f4bc1"
     },
     {
       "path": "/ru/entry-audit",
       "lastmod": "2026-12-29",
-      "fingerprint": "sha256:24bf828d7257c060b3d1d960e26d52c0467cad465d87393e9ae1602f7bdd713c"
+      "fingerprint": "sha256:a3bc0bc31754ad88df0d901a54a4dcc330af425845c4732d49df487c3888eb6a"
     }
   ]
 }
