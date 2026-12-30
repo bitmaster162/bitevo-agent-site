@@ -31,7 +31,11 @@ export function isExactRGapsSuccessor(registryInput, currentnessInput) {
     // 2026-11-21 integration of exact Hydrogen+SEO render, 142 routes, no wildcard.
     '4659dad23e11bf82f608cc556200965a13c0a15a64936a7b8e22182a12c88c47',
     // Same 142 page fingerprints and dates under the exact opt-in analytics envelope.
-    '876b36853e7da32562f1e3401013932f6f5b6656469cb4385f64128005df77f5'
+    '876b36853e7da32562f1e3401013932f6f5b6656469cb4385f64128005df77f5',
+    // 2026-12-29 MARK_1224_0320 item 2: plain RU /ru/phuket-ai-workflow copy + remove "Граница смысла" block across 28 RU parity pages.
+    '0528e2ed73a81505fc329f576ff1cf3cd5862f50778e9d0790f588f2d4e6bd40',
+    // 2026-12-30 join PR #277 (S2-06 EN /entry-audit BreadcrumbList) onto main (#279).
+    'e2d353161a0d1016112368951c38e952265da0f49c82a252ce9e8a48d2399277'
   ].includes(currentnessSha);
   const allowedCurrentnessHashes = new Set([
     pins['src/data/sitemap-currentness.json'],
@@ -60,7 +64,11 @@ export function isExactRGapsSuccessor(registryInput, currentnessInput) {
     // 2026-11-21 integration of exact Hydrogen+SEO render, 142 routes, no wildcard.
     '4659dad23e11bf82f608cc556200965a13c0a15a64936a7b8e22182a12c88c47',
     // Same 142 page fingerprints and dates under the exact opt-in analytics envelope.
-    '876b36853e7da32562f1e3401013932f6f5b6656469cb4385f64128005df77f5'
+    '876b36853e7da32562f1e3401013932f6f5b6656469cb4385f64128005df77f5',
+    // 2026-12-29 MARK_1224_0320 item 2: plain RU /ru/phuket-ai-workflow copy + remove "Граница смысла" block across 28 RU parity pages.
+    '0528e2ed73a81505fc329f576ff1cf3cd5862f50778e9d0790f588f2d4e6bd40',
+    // 2026-12-30 join PR #277 (S2-06 EN /entry-audit BreadcrumbList) onto main (#279).
+    'e2d353161a0d1016112368951c38e952265da0f49c82a252ce9e8a48d2399277'
   ]);
   if (hash(content['src/data/public-route-registry.json']) !== pins['src/data/public-route-registry.json'] ||
       !allowedCurrentnessHashes.has(currentnessSha)) return false;
