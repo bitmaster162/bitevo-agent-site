@@ -28,10 +28,19 @@
     "update:sitemap-currentness": "npm run build:site && node scripts/sitemap-currentness.mjs update && npm run build:site && node scripts/sitemap-currentness.mjs verify",
     "verify:sitemap-currentness": "node scripts/sitemap-currentness.mjs verify"
   },
+  "overrides": {
+    "@vercel/cli-config@0.3.0": {
+      "zod": "4.6.7"
+    },
+    "svgo@4.1.0": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0"
+    }
+  },
   "dependencies": {
     "@vercel/blob": "2.8.0",
     "@vercel/functions": "3.9.9",
-    "astro": "7.2.10"
+    "astro": "7.4.14"
   },
   "devDependencies": {
     "@types/node": "24.19.2",

@@ -103,7 +103,7 @@ check(
   !pkg.dependencies?.['@astrojs/vercel'] &&
   pkg.dependencies?.['@vercel/blob'] === '2.8.0' &&
   pkg.dependencies?.['@vercel/functions'] === '3.9.9' &&
-  pkg.dependencies?.astro === '7.2.10' &&
+  pkg.dependencies?.astro === '7.4.14' &&
   pkg.devDependencies?.esbuild === '0.28.1' &&
   pkg.engines?.node === '24.x',
   'dependency and runtime baseline'
